@@ -1,0 +1,2 @@
+astra-plugin-sdk==0.6.6
+grpcio>=1.60.0

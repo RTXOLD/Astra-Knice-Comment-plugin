@@ -1,0 +1,27 @@
+{
+  "locales": {
+    "ru": {
+      "listing.description": "9e69f50ef309",
+      "listing.name": "a78c1a21e2f6",
+      "settings.auto_detect.description": "41d899eeaf2c",
+      "settings.auto_detect.title": "c31cc76771ad",
+      "settings.enabled.description": "d42feee01602",
+      "settings.enabled.title": "f33b6ae2d309",
+      "settings.engines.description": "4a3ef23a3944",
+      "settings.engines.title": "b3d18394a05b",
+      "settings.exclude.description": "a455ed34eaa5",
+      "settings.exclude.title": "a7c3f8aa5299",
+      "settings.games.description": "0fb03b820b93",
+      "settings.games.title": "05a07438d0ab",
+      "settings.interval.description": "8ca858a4a960",
+      "settings.interval.title": "5ec270a1a373",
+      "settings.known.title": "b1088b05e9ab",
+      "settings.mode.description": "6eb549a165ff",
+      "settings.mode.title": "5f1ec6594c16",
+      "settings.voice.description": "3ff12266d9b2",
+      "settings.voice.title": "09b19aae92b0"
+    }
+  },
+  "schema": "astra.plugin.locales/1",
+  "source": "en"
+}

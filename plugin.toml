@@ -1,0 +1,93 @@
+[plugin]
+id = "game-commentator"
+name = "Game Commentator"
+version = "0.5.0"
+description = "Get short Russian reactions to gameplay on Windows. Astra takes a screen capture on request, on a timer or during active play. Voice is optional."
+author = "RTX OLD"
+license = "MIT"
+
+[platform]
+os = ["windows"]
+arch = ["x86_64"]
+
+[entry]
+command = "python"
+args = ["-m", "main"]
+cwd = "."
+runtimes = ["python"]
+
+[capabilities]
+tools = true
+
+[permissions]
+send_chat_message = { reason = "Ask Astra to comment on a screen capture. Your AI provider may see other windows. Requests can use credits." }
+speak = { reason = "Read game reactions aloud in Astra’s voice and stop them when you leave the game." }
+
+[config]
+schema = '''
+{
+  "type": "object",
+  "properties": {
+    "enabled": {
+      "type": "boolean",
+      "title": "$settings.enabled.title",
+      "default": true,
+      "description": "$settings.enabled.description"
+    },
+    "mode": {
+      "type": "string",
+      "title": "$settings.mode.title",
+      "enum": [
+        "По активности",
+        "По таймеру",
+        "Вручную"
+      ],
+      "default": "По активности",
+      "description": "$settings.mode.description"
+    },
+    "voice": {
+      "type": "boolean",
+      "title": "$settings.voice.title",
+      "description": "$settings.voice.description",
+      "default": true
+    },
+    "auto_detect": {
+      "type": "boolean",
+      "title": "$settings.auto_detect.title",
+      "description": "$settings.auto_detect.description",
+      "default": true
+    },
+    "engines": {
+      "type": "boolean",
+      "title": "$settings.engines.title",
+      "description": "$settings.engines.description",
+      "default": true
+    },
+    "exclude": {
+      "type": "string",
+      "title": "$settings.exclude.title",
+      "description": "$settings.exclude.description",
+      "default": ""
+    },
+    "known": {
+      "type": "boolean",
+      "title": "$settings.known.title",
+      "default": true
+    },
+    "games": {
+      "type": "string",
+      "title": "$settings.games.title",
+      "description": "$settings.games.description",
+      "default": ""
+    },
+    "interval": {
+      "type": "integer",
+      "title": "$settings.interval.title",
+      "minimum": 30,
+      "maximum": 7200,
+      "default": 90,
+      "description": "$settings.interval.description"
+    }
+  }
+}
+'''

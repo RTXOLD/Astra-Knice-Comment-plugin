@@ -1,0 +1,21 @@
+{
+  "listing.name": "Игровой комментатор",
+  "listing.description": "Короткие реакции на игру в Windows. Астра смотрит на экран по просьбе, по таймеру или во время активной игры. Озвучку можно отключить.",
+  "settings.enabled.title": "Комментировать игры",
+  "settings.enabled.description": "На снимок может попасть весь экран, включая другие окна. Запросы могут расходовать кредиты.",
+  "settings.mode.title": "Когда комментировать",
+  "settings.mode.description": "Активность мыши и клавиатуры, время в фокусе или только по просьбе.",
+  "settings.voice.title": "Озвучивать комментарии",
+  "settings.voice.description": "Если выключено, ответы останутся в чате плагина.",
+  "settings.auto_detect.title": "Автоматически распознавать игры",
+  "settings.auto_detect.description": "Проверяет локальные данные Steam и, если включено, файлы игровых движков.",
+  "settings.engines.title": "Распознавать по игровому движку",
+  "settings.engines.description": "Unity, Unreal Engine и Godot. Иногда эти движки используют обычные приложения.",
+  "settings.exclude.title": "Никогда не комментировать",
+  "settings.exclude.description": "Имена EXE или полные пути через точку с запятой. Исключения имеют высший приоритет.",
+  "settings.known.title": "Использовать встроенный список игр Steam",
+  "settings.games.title": "Другие игры",
+  "settings.games.description": "Полные пути к игровым EXE через точку с запятой. Не добавляйте лаунчеры.",
+  "settings.interval.title": "Интервал в секундах",
+  "settings.interval.description": "От 30 до 7200 секунд. По активности пауза может быть до 50% длиннее."
+}

@@ -1,0 +1,16 @@
+.build/
+__pycache__/
+.venv/
+*.astraplugin
+.astra-venv.json
+.env
+.env.*
+*.log
+*.py[cod]
+*.zip
+*.rar
+dist/
+.pytest_cache/
+.idea/
+.vscode/
+Thumbs.db

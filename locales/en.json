@@ -1,0 +1,21 @@
+{
+  "listing.name": "Game Commentator",
+  "listing.description": "Get short Russian reactions to gameplay on Windows. Astra takes a screen capture on request, on a timer or during active play. Voice is optional.",
+  "settings.enabled.title": "Enable game commentary",
+  "settings.enabled.description": "Astra may capture the entire screen, including other windows. Requests can use credits.",
+  "settings.mode.title": "Comment timing",
+  "settings.mode.description": "По активности = active input, По таймеру = focus timer, Вручную = manual only.",
+  "settings.voice.title": "Speak comments aloud",
+  "settings.voice.description": "Turn off to keep replies in the plugin chat.",
+  "settings.auto_detect.title": "Detect games automatically",
+  "settings.auto_detect.description": "Use local Steam data and, if enabled, game engine files.",
+  "settings.engines.title": "Check game engine files",
+  "settings.engines.description": "Unity, Unreal Engine and Godot can also be used by non-game apps.",
+  "settings.exclude.title": "Never comment on these apps",
+  "settings.exclude.description": "EXE names or full paths separated by semicolons. Exclusions take priority.",
+  "settings.known.title": "Use the built-in Steam list",
+  "settings.games.title": "Additional games",
+  "settings.games.description": "Full paths to game executables separated by semicolons. Avoid shared launchers.",
+  "settings.interval.title": "Interval in seconds",
+  "settings.interval.description": "30 to 7200 seconds. Active play adds up to 50% variation."
+}
