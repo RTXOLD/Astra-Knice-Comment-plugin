@@ -9,8 +9,8 @@ import zipfile
 
 ROOT = Path(__file__).resolve().parents[1]
 RUNTIME = (
-    "plugin.toml", "main.py", "game_window.py", "games.py", "detection.py",
-    "requirements.txt", "requirements.lock", "LICENSE", "README.md",
+    "plugin.toml", "main.py", "game_window.py", "games.py", "detection.py", "profiles.py", "session_memory.py",
+    "requirements.txt", "requirements.lock", "LICENSE", "README.md", "icon.svg",
     "locales.lock.json", "locales/en.json", "locales/ru.json",
 )
 SOURCE = RUNTIME + (

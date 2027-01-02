@@ -1,7 +1,7 @@
 [plugin]
 id = "game-commentator"
 name = "Game Commentator"
-version = "0.5.0"
+version = "0.6.0"
 description = "Get short Russian reactions to gameplay on Windows. Astra takes a screen capture on request, on a timer or during active play. Voice is optional."
 author = "RTX OLD"
 license = "MIT"
@@ -44,6 +44,19 @@ schema = '''
       ],
       "default": "По активности",
       "description": "$settings.mode.description"
+    },
+    "style": {
+      "type": "string",
+      "title": "$settings.style.title",
+      "description": "$settings.style.description",
+      "enum": ["Напарница", "Тактик", "Болельщица", "Ирония", "Спокойно"],
+      "default": "Напарница"
+    },
+    "memory": {
+      "type": "boolean",
+      "title": "$settings.memory.title",
+      "description": "$settings.memory.description",
+      "default": true
     },
     "voice": {
       "type": "boolean",
